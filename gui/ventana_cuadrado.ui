@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>237</width>
+    <height>188</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Calculadora</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QDialog {
+    background-color: #F4F6F9;
+    border-radius: 15px;
+}
+
+QLabel {
+    color: #343A40;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 14px;
+}
+
+QLabel#labelResultado {
+    color: #343A40;
+	font-size : 48pt;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 14px;
+}
+
+QLabel#labelTitulo {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+QLineEdit {
+    background-color: #FFFFFF;
+    border: 2px solid #E0E0E0;
+    border-radius: 10px;
+    padding: 8px;
+    font-size: 14px;
+}
+
+QLineEdit:focus {
+    border: 2px solid #A8DADC;
+}
+
+QPushButton {
+    background-color: #A8DADC;
+    border-radius: 12px;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #74C0FC;
+}
+
+QPushButton:pressed {
+    background-color: #5DA9E9;
+}
+
+QLabel#labelResultado {
+    background-color: #B7E4C7;
+    border-radius: 10px;
+    padding: 8px;
+    font-weight: bold;
+}</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <layout class="QGridLayout" name="gridLayout">
+     <item row="0" column="1">
+      <widget class="QLineEdit" name="edit_num1"/>
+     </item>
+     <item row="2" column="1">
+      <widget class="QLabel" name="labelResultado">
+       <property name="font">
+        <font>
+         <family>Segoe UI</family>
+         <pointsize>-1</pointsize>
+         <weight>75</weight>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true"/>
+       </property>
+       <property name="text">
+        <string>0</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="1">
+      <widget class="QPushButton" name="boton_suma">
+       <property name="text">
+        <string>cuadrado</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="0">
+      <widget class="QLabel" name="label">
+       <property name="text">
+        <string>Numero 1 </string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
